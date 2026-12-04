@@ -18,7 +18,8 @@
 <img width="1919" height="1079" alt="Screenshot 2026-12-04 134452" src="https://github.com/user-attachments/assets/73b96383-2729-455a-aaf1-a4c819a41c5c" />
 
 ### ภาพแสดงสถานะระบบตอนปกติ (Online)
-<img width="954" height="1030" alt="Screenshot 2026-12-04 140236" src="https://github.com/user-attachments/assets/d4b5a20b-49f6-42d3-9a33-735fa69937c5" />
+<img width="1919" height="1079" alt="Screenshot 2026-12-04 135734" src="https://github.com/user-attachments/assets/27b981a4-2840-40b4-bc0f-fd3edfccdf65" />
+
 
 
 
